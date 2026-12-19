@@ -2,6 +2,13 @@
 
 All notable changes to `talking-head-monitor-skill` will be documented in this file.
 
+## [v1.1.0] - 2026-12-19
+
+### Added
+- **每日午间红绿高亮 Excel 复盘表引擎（`scripts/export_review_table.py`）**：按「橙色表头三列循环（`核心指标` | `<视频标题>` | `迭代建议`）」自动生成 8 项核心指标复盘表格。
+- **一眼抓重点红绿视觉标注规则**：严重短板数据整格标红（`#F24949`），优秀达标维度整格标绿（`#B2D800`），常规观察项白底呈现。
+- **已复盘视频增量去重台账（`<dataDir>/reviewed_videos.json`）**：自动记录已调研看过的视频，未来每日巡检只抓取并整理未复盘的最新视频，绝不重复做旧视频复盘。
+
 ## [v1.0.0] - 2026-12-19
 
 ### Added
