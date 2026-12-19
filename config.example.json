@@ -1,0 +1,88 @@
+{
+  "account": {
+    "platform": "douyin",
+    "displayName": "你的账号昵称",
+    "handle": "your_handle",
+    "creatorCenterUrl": "https://creator.douyin.com/creator-micro/content/manage",
+    "douplusWebUrl": "https://doujia.douyin.com",
+    "niche": "AI / 效率 / 商业 / 知识口播"
+  },
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "collectCron": "0 0,12 * * *",
+    "reportCron": "0 12 * * *",
+    "minObserveHours": 2,
+    "optimalLaunchWindows": [
+      "11:30-13:00",
+      "18:00-20:30",
+      "21:00-22:30"
+    ]
+  },
+  "budget": {
+    "currency": "CNY",
+    "monthlyCap": 1000,
+    "spentThisMonth": 0,
+    "defaultOrderAmount": 100,
+    "testOrderAmount": 100,
+    "boostOrderAmount": 200,
+    "maxOrdersPerVideo": 3,
+    "stopLossSpend": 40,
+    "durationHours": 24,
+    "avoidIosInAppCharge": true
+  },
+  "targeting": {
+    "preferredMode": "相似达人自定义",
+    "similarCreators": [
+      "填写3-5个比你高1个量级的垂直对标账号昵称"
+    ],
+    "ageHint": "24-40 岁（仅做轻度过滤，避免过窄定向）",
+    "note": "勾选相似达人后，不要同时死锁省份/多标签，防止人群过窄跑不动"
+  },
+  "thresholds": {
+    "bounce2sPromote": 0.36,
+    "bounce2sWatch": 0.43,
+    "bounce2sReject": 0.45,
+    "complete5sPromote": 0.38,
+    "complete5sWatch": 0.32,
+    "complete5sReject": 0.28,
+    "likeRateGood": 0.025,
+    "saveRateGood": 0.012,
+    "shareRateGood": 0.0025,
+    "commentRateHealthy": 0.005,
+    "followRateStrong": 0.003,
+    "followRateBreakout": 0.005,
+    "profileVisitRateGood": 0.015,
+    "profileToFollowGood": 0.12,
+    "minViewsToEvaluate": 200,
+    "minViewsToPromote": 450,
+    "maxCpaFollowRmb": 5.0,
+    "stopLossCpaFollowRmb": 8.0,
+    "retention2mStrong": 0.035
+  },
+  "storage": {
+    "dataDir": "./data"
+  },
+  "openclaw": {
+    "enabled": false,
+    "browserProfile": "openclaw",
+    "channel": "your-channel-id",
+    "account": "your-channel-account-id",
+    "target": "your-mobile-recipient-id"
+  },
+  "safety": {
+    "readOnlyMonitoring": true,
+    "neverAutoPay": true,
+    "skipHardExternalCtaVideos": true,
+    "hardCtaKeywords": [
+      "加微信",
+      "加V",
+      "私信领",
+      "扣字领",
+      "扣字免费发",
+      "免费发资料",
+      "领资料",
+      "进群领",
+      "GitHub"
+    ]
+  }
+}

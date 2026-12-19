@@ -1,0 +1,21 @@
+# Local private configuration & secrets (NEVER commit!)
+config.local.json
+*.local.json
+.env
+.env.*
+
+# Collected account snapshots, databases & logs
+data/
+logs/
+snapshots/
+output/
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.png
+*.jpg
+*.jpeg
+.DS_Store
+__pycache__/
+*.pyc
